@@ -53,4 +53,4 @@ All functions that take parameters have the following form: `function(parameter1
 var a = random(from: 0.0, to: 2.0 * M_PI)
 ```
 
-For a list of built-in functions, see 
+For a list of built-in functions, see [Built-In Functions](https://github.com/maxkatzmann/hydra/wiki/Built-In-Functions).
