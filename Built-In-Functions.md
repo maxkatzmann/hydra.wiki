@@ -1,0 +1,1 @@
+In the following we list all built-in functions that are supported in Hydra. A described as `function(parameter1:(Type1), parameter2:(Type2), ...)`.
