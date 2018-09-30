@@ -21,4 +21,12 @@ As we have seen above, variables are defined using the keyword `var`. Once a var
 ```
 var a = 5
 var b = a + 2
+a = 2 * b
+```
+Note that you cannot assign a value to an undefined variable, which means you always need to define a variable using the `var` keyword, and assign an initial value to it, before further usage. It is, however, not allowed to define the same variable twice. Meaning the following code would lead to an error:
+```
+var a = 5
+var a = 5
+Error in line 1: Redefinition of : 'a'.
+(Code was not interpreted.)
 ```
