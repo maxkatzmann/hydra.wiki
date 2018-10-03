@@ -18,9 +18,9 @@ var a // Invalid assignment. Use 'a = 10.0' or 'var a = 10.0' to assign a variab
 
 As we have seen above, variables are defined using the keyword `var`. Once a variable is defined, the value it contains can be accessed or new values can be assigned to it:
 ``` swift
-var a = 5
-var b = a + 2
-a = 2 * b
+var a = 5 // a = 5
+var b = a + 2 // b = 7
+a = 2 * b // a = 14
 ```
 Numerical values are internally represented as Doubles. Note that you cannot assign a value to an undefined variable, which means you always need to define a variable using the `var` keyword, and assign an initial value to it, before further usage. It is, however, not allowed to define the same variable twice. Meaning the following code would lead to an error:
 ``` swift
@@ -65,4 +65,42 @@ The properties of a non-primitive object are accessed using `.`-notation.
 ``` swift
 var point = Pol(r: random(from: 0.0, to 10.0), phi: M_PI / 4.0) // A point with a random radius
 var radius = point.r // The radius of the point
+```
+
+#### Loops
+
+Hydra supports range-based for-loops using the following notation: 
+``` swift
+for i in [L, S, U] {
+    ...
+}
+```
+There `i` is the loop variable , `L` is the lower bound, `S` is the step size and `U` is the upper bound. The range includes the lower bound. The range only includes the upper bound, if `i` = `U` at some point during the execution. The loop variable `i` may be manipulated in the loop. Hydra also supports nested loops.
+``` swift
+for i in [0, 1, 3] {
+    print(message: "\(2.0 * i)\n")
+}
+// 0
+// 2
+// 4
+// 6
+
+for i in [0, 2, 5] {
+    print(message: "\(i * i)\n")
+}
+// 0
+// 4
+// 16
+
+for i in [0, 1, 2] {
+    for j in [0, 1, i] {
+        print(message: "\(i + j)\n")
+    }
+}
+// 0
+// 1
+// 2
+// 2
+// 3
+// 4
 ```
