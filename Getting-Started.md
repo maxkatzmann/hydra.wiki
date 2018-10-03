@@ -25,7 +25,7 @@ a = 2 * b // a = 14
 Numerical values are internally represented as Doubles. Note that you cannot assign a value to an undefined variable, which means you always need to define a variable using the `var` keyword, and assign an initial value to it, before further usage. It is, however, not allowed to define the same variable twice. Meaning the following code would lead to an error:
 ``` swift
 var a = 5
-var a = 5 // Error in line 2: Redefinition of : 'a'.
+var a = 5 // Error in line 2: Redefinition of: 'a'.
 ```
 
 Variables can be any combination of letters and numbers. Additionally, variables names can contain '_' but not at the beginning! This pattern is reserved for so called _hidden variables_, which will be introduced later.
