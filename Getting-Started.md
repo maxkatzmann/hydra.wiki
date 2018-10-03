@@ -45,9 +45,24 @@ At the moment Hydra does _not_ allow the definition of custom functions. In the 
 ``` swift
 var a = exp(x: 3.4) // e^3.4 = 29.964100
 ```
-All functions that take parameters have the following form: `function(parameter1: value1, parameter2: value2, ...)`. The parameter names must not be omitted. An example of a built-in function that takes two parameters is `random(from:to:)` which returns number that is uniformly distributed within the passed bounds:
+All functions that take parameters have the following form: `function(parameter1: value1, parameter2: value2, ...)`. The parameter names must not be omitted. An example of a built-in function that takes two parameters is `random(from:to:)` which returns a number that is uniformly distributed within the passed bounds:
 ``` swift
 var a = random(from: 0.0, to: 2.0 * M_PI)
 ```
 
 For a list of built-in functions, see [Built-In Functions](https://github.com/maxkatzmann/hydra/wiki/Built-In-Functions).
+
+#### Initializations
+
+Besides primitive numbers, Hydra has a built-in type called `Pol` that represents a polar coordinate. A `Pol` object is defined by its radius `r` and angular coordinate `phi`. The initialization of a `Pol` object looks just like a function call: `Pol(r:phi:)`:
+``` swift
+var origin = Pol(r: 0.0, phi: 0.0)
+```
+
+#### Property Access
+
+The properties of a non-primitive object are accessed using `.`-notation.
+``` swift
+var point = Pol(r: random(from: 0.0, to 10.0), phi: M_PI / 4.0) // A point with a random radius
+var radius = point.r // The radius of the point
+```
