@@ -90,3 +90,35 @@ var a = log(x: exp(x: 1)) // a = 1
 print(message: "The natural logarithm of e is: \(a)!\n") // The natural logarithm of e is: 1!
 ```
 ***
+#### random
+``` swift
+random(from:(Number), to:(Number))
+```
+Returns a random number that is uniformly distributed between `from` and `to`. The lower bound `from` has to be smaller than the upper bound `to`.
+``` swift
+var a = random(from: M_PI, to: 2.0 * M_PI) // a in [M_PI, " * M_PI]
+```
+***
+#### save
+``` swift
+save(file:(String))
+```
+Saves the current canvas to a file at the path defined by `file`. The `file` may contain escape sequences indicated by `\( )`. Currently `.ipe` is the only supported output format.
+``` swift
+var a = 1
+save(file: "empty_\(a).ipe") // Canvas is saved to "empty_1.ipe"
+```
+***
+#### set_resolution
+``` swift
+set_resolution(x:(Number))
+```
+Sets the resolution of the canvas to `x` which must be a positive number. As a result, objects that are added to the canvas after the resolution update are drawn using the specified resolution. (Objects drawn before the call are _not_ affected)
+
+All objects in Hydra are drawn by walking along the outline of the object in a step-wise manner and connecting the obtained positions with straight lines. The higher the resolution, the smaller these steps.
+
+The default value is `100.0`.
+``` swift
+set_resolution(x: 200.0) // Double the default resolution.
+```
+***
