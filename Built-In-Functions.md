@@ -122,3 +122,30 @@ The default value is `100.0`.
 set_resolution(x: 200.0) // Double the default resolution.
 ```
 ***
+#### sin
+``` swift
+sin(x:(Number))
+```
+Evaluates the sine function at the passed value.
+``` swift
+var a = sin(x: M_P / 2.0) // a = 1
+```
+***
+#### sinh
+``` swift
+sinh(x:(Number))
+```
+Evaluates the hyperbolic sine function at the passed value.
+``` swift
+var a = sinh(x: 0) // a = 0
+```
+***
+#### theta
+``` swift
+theta(r1:(Number), r2:(Number), R:(Number))
+```
+This function represents hyperbolic law of cosines, rearranged to determine the angle between `r1` and `r2`, to the opposite of `R`. The parameters are the lengths of the sides of the triangle.
+``` swift
+var a = theta(r1: 5.0, r2: 7.0, R: 10.0)
+```
+***
