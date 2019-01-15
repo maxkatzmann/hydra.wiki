@@ -104,3 +104,17 @@ for i in [0, 1, 2] {
 // 3
 // 4
 ```
+
+#### Function Definitions
+
+Hydra supports the definition of functions using the following syntax.
+``` swift
+func functionName(parameter1, parameter2) {
+    ...
+}
+```
+The function automatically returns the result of the last statement in the function.
+This function is then called as
+``` swift
+functionName(parameter1: value1, parameter2: value2)
+```
