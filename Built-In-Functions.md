@@ -170,5 +170,5 @@ var a = theta(r1: 5.0, r2: 7.0, R: 10.0)
 translate(point:(Pol), by:(Number))
 ```
 Returns a `Pol` object that represents a point which is obtained by applying the following translation to the passed `point`. The translation that is applied moves a point _p_ on the origin to the point _p'_ whose radius is the absolute value of `by`. If `by` is negative the angular coordinate of _p'_ is π, otherwise it is 0.
-
+![An example of the application of the translate function.](https://github.com/maxkatzmann/hydra/blob/master/images/translate.png)
 ***
