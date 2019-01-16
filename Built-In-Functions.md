@@ -51,6 +51,16 @@ var end = Pol(r: R, phi: 0.0)
 curve_angle(from: start, to: end, angle: theta(r1: _p.r, r2: _p.r, R))
 ```
 ***
+
+#### distance
+``` swift
+distance(from:(Pol), to:(Pol))
+```
+Returns the hyperbolic distance between the points `from` and `to`. 
+
+The parameters `from` and `to` are polar coordinates.
+
+***
 #### exp
 ``` swift
 exp(x:(Number))
@@ -98,6 +108,12 @@ Returns a random number that is uniformly distributed between `from` and `to`. T
 ``` swift
 var a = random(from: M_PI, to: 2.0 * M_PI) // a in [M_PI, " * M_PI]
 ```
+***
+#### rotate
+``` swift
+rotate(point:(Pol), by:(Number))
+```
+Returns a `Pol` object that is obtained by rotating the `point` around the origin by an angle of `by`.
 ***
 #### save
 ``` swift
@@ -148,4 +164,11 @@ This function represents hyperbolic law of cosines, rearranged to determine the 
 ``` swift
 var a = theta(r1: 5.0, r2: 7.0, R: 10.0)
 ```
+***
+#### translate
+``` swift
+translate(point:(Pol), by:(Number))
+```
+Returns a `Pol` object that represents a point which is obtained by applying the following translation to the passed `point`. The translation that is applied moves a point _p_ on the origin to the point _p'_ whose radius is the absolute value of `by`. If `by` is negative the angular coordinate of _p'_ is π, otherwise it is 0.
+
 ***
