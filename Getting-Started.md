@@ -41,9 +41,9 @@ Currently, Hydra supports one mathematical constant `M_PI`, which is internally 
 
 #### Functions
 
-At the moment Hydra does _not_ allow the definition of custom functions. In the following we explain how built-in functions work. Hydra supports a collection of mathematical functions like `exp(x:)` which evaluates the exponential function at the passed parameter `x`:
+In the following we explain how built-in functions work. Hydra supports a collection of mathematical functions like `exp(x:)` which evaluates the exponential function at the passed parameter `x`:
 ``` swift
-var a = exp(x: 3.4) // e^3.4 = 29.964100
+var a = exp(x: 3.4) // a = e^3.4 = 29.964100
 ```
 All functions that take parameters have the following form: `function(parameter1: value1, parameter2: value2, ...)`. The parameter names must not be omitted. An example of a built-in function that takes two parameters is `random(from:to:)` which returns a number that is uniformly distributed within the passed bounds:
 ``` swift
@@ -51,6 +51,36 @@ var a = random(from: 0.0, to: 2.0 * M_PI)
 ```
 
 For a list of built-in functions, see [Built-In Functions](https://github.com/maxkatzmann/hydra/wiki/Built-In-Functions).
+
+Additionally, Hydra supports the definition of custom functions using the following syntax.
+``` swift
+func functionName(parameter1, parameter2) {
+    ...
+}
+```
+This function is then called as
+``` swift
+functionName(parameter1: value1, parameter2: value2)
+```
+
+A custom function automatically returns the result of the last statement in the function.  For example the code
+``` swift
+func printAndReturnRandom() {
+     var r = random(from: 0, to: 5)
+     print(message: "The number is: \(r)\n")
+     r
+}
+
+var s = printAndReturnRandom()
+print(message: "Can confirm: \(s)\n")
+```
+May lead to an output like
+```
+The number is: 0.164877
+Can confirm: 0.164877
+```
+
+Note, that it is important to define the function before calling it for the first time.
 
 #### Initializations
 
@@ -103,18 +133,4 @@ for i in [0, 1, 2] {
 // 2
 // 3
 // 4
-```
-
-#### Function Definitions
-
-Hydra supports the definition of functions using the following syntax.
-``` swift
-func functionName(parameter1, parameter2) {
-    ...
-}
-```
-The function automatically returns the result of the last statement in the function.
-This function is then called as
-``` swift
-functionName(parameter1: value1, parameter2: value2)
 ```
