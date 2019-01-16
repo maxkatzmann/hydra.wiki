@@ -37,7 +37,7 @@ Hydra supports mathematical expressions containing the operators `+` (addition),
 var a = 5 * 3 + 2 // a = 17
 a = 5 * (3 + 2) // a = 25
 ```
-Currently, Hydra supports one mathematical constant `M_PI`, which is internally represented with C++'s `M_PI`.
+Currently, Hydra supports one mathematical constant `M_PI`, which is internally represented with C++'s `M_PI`.  Additionally, there is no support for the unary minus operator at the moment. However, `0 - x` works just fine.
 
 #### Functions
 
