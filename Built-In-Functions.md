@@ -72,7 +72,29 @@ curve_angle(from: start, to: end, angle: theta(r1: _p.r, r2: _p.r, R))
 ```
 ***
 
-#### distance
+#### curve_distance
+``` swift
+curve_distance(from:(Pol), to:(Pol), distance:(Number)) {_p:(Pol)}
+```
+Draws a curve containing the points that have a distance of `distance` perpendicular to the line containing the points `from` and `to`. 
+
+The parameters `from` and `to` are polar coordinates.
+
+The `distance` parameter needs to evaluate to a number. It is the _only_ parameter that may contain the _hidden variable_ `_p`. Basically `curve_distance` draws the curve by walking from point `from` to point `to`, and evaluating `distance` at each point `_p`.
+
+If the `distance` parameter is negative the curve is drawn on the other side of the line containing `from` and `to`, than it would be if `distance` was positive.
+
+``` swift
+var R = 10.0
+var start = Pol(r: R / 2.0, phi: 0.0)
+var end = Pol(r: R, phi: 0.0)
+
+// Draw the hypercycle of radius 3.0 around the line segment from start to end
+curve_distance(from: start, to: end, distance: 3.0)
+```
+***
+
+#### curve_distance
 ``` swift
 distance(from:(Pol), to:(Pol))
 ```
