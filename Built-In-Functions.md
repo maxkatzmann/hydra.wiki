@@ -1,4 +1,23 @@
-In the following we list all built-in functions that are supported in Hydra, in alphabetical order. A Funktion is described as `function(parameter1:(Type1), parameter2:(Type2), ...)`.
+In the following we list all built-in functions that are supported in Hydra, in alphabetical order. A function is described as `function(parameter1:(Type1), parameter2:(Type2), ...)`.
+
+* [circle](#circle)
+* [clear](#clear)
+* [cos](#cos)
+* [cosh](#cosh)
+* [curve_angle](#curve_angle)
+* [distance](#distance)
+* [exp](#exp)
+* [line](#line)
+* [log](#log)
+* [print](#print)
+* [random](#random)
+* [rotate](#rotate)
+* [save](#save)
+* [set_resolution](#set_resolution)
+* [sin](#sin)
+* [sinh](#sinh)
+* [translate](#translate)
+
 ***
 #### circle
 ``` swift
