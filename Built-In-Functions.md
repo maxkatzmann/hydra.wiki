@@ -5,6 +5,7 @@ In the following we list all built-in functions that are supported in Hydra, in 
 * [cos](#cos)
 * [cosh](#cosh)
 * [curve_angle](#curve_angle)
+* [curve_distance](#curve_distance)
 * [distance](#distance)
 * [exp](#exp)
 * [line](#line)
