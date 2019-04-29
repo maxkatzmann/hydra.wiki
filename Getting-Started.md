@@ -80,7 +80,7 @@ The number is: 0.164877
 Can confirm: 0.164877
 ```
 
-Note, that it is important to define the function before calling it for the first time.
+Note, that it is important to define the function before calling it for the first time.  As can be seen above, strings can contain the contents of variables using the escape sequence `\()`, i.e., the string `"My number is \(1.5)"` is the same as `"My number is 1.5"`.
 
 #### Initializations
 
