@@ -173,7 +173,7 @@ Returns a `Pol` object that is obtained by rotating the `point` around the origi
 ``` swift
 save(file:(String))
 ```
-Saves the current canvas to a file at the path defined by `file`. The `file` may contain escape sequences indicated by `\( )`. Currently `.ipe` is the only supported output format.
+Saves the current canvas to a file at the path defined by `file`. The `file` may contain escape sequences indicated by `\( )`. The currently supported output formats are `.ipe` for [Ipe](http://ipe.otfried.org) files and `.svg` for [SVG](https://www.w3.org/Graphics/SVG/) files.
 ``` swift
 var a = 1
 save(file: "empty_\(a).ipe") // Canvas is saved to "empty_1.ipe"
