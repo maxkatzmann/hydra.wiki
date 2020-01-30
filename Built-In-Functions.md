@@ -8,8 +8,9 @@ In the following we list all built-in functions that are supported in Hydra, in 
 * [curve_distance](#curve_distance)
 * [distance](#distance)
 * [exp](#exp)
-* [line](#line)
 * [log](#log)
+* [line](#line)
+* [mark](#mark)
 * [print](#print)
 * [random](#random)
 * [rotate](#rotate)
@@ -123,6 +124,17 @@ var end = Pol(r: 3.0, phi: M_PI / 4.0)
 line(from: start, to: end)
 ```
 ***
+#### line
+``` swift
+line(from:(Pol), to:(Pol))
+```
+Draws a hyperbolic line between the polar coordinates `from` and `to`. 
+``` swift
+var start = Pol(r: 7.0, phi: 0.0)
+var end = Pol(r: 3.0, phi: M_PI / 4.0)
+line(from: start, to: end)
+```
+***
 #### log
 ``` swift
 log(x:(Number))
@@ -132,14 +144,14 @@ Evaluates the natural logarithm at the passed value.
 var a = log(x: exp(x: 1)) // a = 1
 ```
 ***
-#### print
+#### mark
 ``` swift
-print(message:(String))
+mark(center:(Pol), radius:(double))
 ```
-Prints the passed message to the console. The `message` may contain new lines "\n" and is allowed to have escape sequences indicated by `\( )`.
+Draws a filled (Euclidean) circle of the passed `radius` centered at the passed `center`.
 ``` swift
-var a = log(x: exp(x: 1)) // a = 1
-print(message: "The natural logarithm of e is: \(a)!\n") // The natural logarithm of e is: 1!
+var p = Pol(r: 3.0, phi: M_PI / 4.0)
+mark(center: p, radius: 3.0)
 ```
 ***
 #### random
