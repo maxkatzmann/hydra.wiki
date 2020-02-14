@@ -93,7 +93,7 @@ var origin = Pol(r: 0.0, phi: 0.0)
 
 The properties of a non-primitive object are accessed using `.`-notation.
 ``` swift
-var point = Pol(r: random(from: 0.0, to 10.0), phi: M_PI / 4.0) // A point with a random radius
+var point = Pol(r: random(from: 0.0, to: 10.0), phi: M_PI / 4.0) // A point with a random radius
 var radius = point.r // The radius of the point
 ```
 
