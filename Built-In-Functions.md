@@ -69,7 +69,7 @@ The `angle` parameter needs to evaluate to a number. It is the _only_ parameter 
 var R = 10.0
 var start = Pol(r: R / 2.0, phi: 0.0)
 var end = Pol(r: R, phi: 0.0)
-curve_angle(from: start, to: end, angle: theta(r1: _p.r, r2: _p.r, R))
+curve_angle(from: start, to: end, angle: theta(r1: _p.r, r2: _p.r, R: R))
 ```
 ***
 
