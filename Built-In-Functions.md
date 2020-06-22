@@ -160,7 +160,7 @@ random(from:(Number), to:(Number))
 ```
 Returns a random number that is uniformly distributed between `from` and `to`. The lower bound `from` has to be smaller than the upper bound `to`.
 ``` swift
-var a = random(from: M_PI, to: 2.0 * M_PI) // a in [M_PI, " * M_PI]
+var a = random(from: M_PI, to: 2.0 * M_PI) // a in [M_PI, 2 * M_PI]
 ```
 ***
 #### rotate
