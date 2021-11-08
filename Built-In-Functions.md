@@ -95,7 +95,7 @@ curve_distance(from: start, to: end, distance: 3.0)
 ```
 ***
 
-#### curve_distance
+#### distance
 ``` swift
 distance(from:(Pol), to:(Pol))
 ```
