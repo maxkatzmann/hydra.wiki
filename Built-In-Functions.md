@@ -10,6 +10,7 @@ In the following we list all built-in functions that are supported in Hydra, in 
 * [exp](#exp)
 * [log](#log)
 * [line](#line)
+* [line_euc](#line)
 * [mark](#mark)
 * [print](#print)
 * [random](#random)
@@ -124,15 +125,15 @@ var end = Pol(r: 3.0, phi: M_PI / 4.0)
 line(from: start, to: end)
 ```
 ***
-#### line
+#### line_euc
 ``` swift
-line(from:(Pol), to:(Pol))
+line_euc(from:(Pol), to:(Pol))
 ```
-Draws a hyperbolic line between the polar coordinates `from` and `to`. 
+Draws a Euclidean line between the polar coordinates `from` and `to`. 
 ``` swift
 var start = Pol(r: 7.0, phi: 0.0)
 var end = Pol(r: 3.0, phi: M_PI / 4.0)
-line(from: start, to: end)
+line_euc(from: start, to: end)
 ```
 ***
 #### log
